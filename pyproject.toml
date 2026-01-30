@@ -1,0 +1,24 @@
+[project]
+name = "noir-grove"
+version = "0.1.0"
+description = "Instagram-like REST API platform for Naturium artists"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.115.0",
+    "uvicorn==0.32.0",
+    "sqlalchemy==2.0.36",
+    "pymysql==1.1.1",
+    "bcrypt==4.2.1",
+    "pyjwt==2.9.0",
+    "pydantic==2.10.3",
+    "pydantic-settings==2.6.1",
+    "python-multipart==0.0.20",
+    "email-validator==2.2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
